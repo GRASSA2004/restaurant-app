@@ -1,0 +1,6 @@
+{
+  "name": "Maison Solaire",
+  "description": "Plateforme web complète de commande de repas en ligne en direct sans commission : menu filtrable, personnalisation des plats, panier, paiement multi-moyens, suivi temps réel en 6 statuts, tableau de bord restaurateur avec alerte sonore, gestion livreur et administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
